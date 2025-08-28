@@ -9,14 +9,6 @@
 
 **Jenkins | Docker | Kubernetes | Terraform on AWS**
 
-✨ **What You'll Learn:**
-- ✅ End-to-end CI/CD pipeline implementation
-- ✅ Containerization with Docker
-- ✅ Kubernetes orchestration on AWS EKS
-- ✅ Infrastructure as Code with Terraform
-- ✅ Monitoring with Prometheus & Grafana
-- ✅ GitOps with ArgoCD
-
 
 ## 🛠️ Project Overview
 
